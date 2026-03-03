@@ -1,8 +1,8 @@
 # Main context (this is the global configuration)
-worker_processes 1;
+worker_processes 1; // Number of worker processes, nginx uses worker processes that handle many connections using a single-threaded event loop. The number of worker processes can be set to auto to automatically detect the number of CPU cores and set the worker processes accordingly.
 
 events {
-    worker_connections 1024;
+    worker_connections 1024; // Maximum number of simultaneous connections that can be handled by a worker process. This setting is important for performance and should be set according to the expected traffic load.
 }
 
 http {
